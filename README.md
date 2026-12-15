@@ -2,14 +2,9 @@
 
 > 오픈클로(OpenClaw) AI 에이전트의 보안 취약점과 기업 환경에서의 사용 위험성을 분석한 리서치 보고서입니다.
 
-[![GitHub Pages](https://img.shields.io/badge/Demo-GitHub%20Pages-blue?style=for-the-badge)](https://kyangkyongkyungkyang.github.io/openclaw-security-research/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
 ## Demo
 
 **[데모 페이지 바로가기](https://kyangkyongkyungkyang.github.io/openclaw-security-research/)**
-
-모바일 반응형으로 제작되어 어떤 디바이스에서든 최적화된 읽기 경험을 제공합니다.
 
 ## 핵심 발견사항
 
